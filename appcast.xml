@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.3.12</title>
+      <pubDate>Sun, 06 Dec 2026 23:52:46 +0100</pubDate>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:shortVersionString>0.3.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Plugging in a display that can't show HDR mid-film no longer throws the buffer away: playback switches to tone-mapped SDR in place and keeps everything already downloaded.</li><li>The Info tab shows HDR10 → SDR when the current display can't present HDR, so you can tell when a film is being tone-mapped.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.3.12/Cinola-0.3.12.zip" type="application/octet-stream" sparkle:edSignature="IlvfqlO+gCUx9GEon4zsJ1osuz+NWQbpL+gfqCGZVHxzX2mOYnSKxKfRR0xaNUAPMzKpu9McOZxQy38jD2gaDw==" length="29349294"/>
+    </item>
+    <item>
       <title>Cinola 0.3.11</title>
       <pubDate>Sun, 06 Dec 2026 23:30:10 +0100</pubDate>
       <sparkle:version>73</sparkle:version>
