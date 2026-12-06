@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.3.13</title>
+      <pubDate>Mon, 07 Dec 2026 00:17:16 +0100</pubDate>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>About the File shows each audio track's bitrate.</li><li>A cleaner audio picker on movie pages: tracks grouped by language, the dubbing studio first, the format underneath and the bitrate in its own column.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.3.13/Cinola-0.3.13.zip" type="application/octet-stream" sparkle:edSignature="8VvPetyMJGF+sXcit0VWQM9kYJokLCyznsjgOWg6g6f/7u7o+Blg6n1A77cupJkit5hF7TqRRrOLM+GPHDE2BQ==" length="29371887"/>
+    </item>
+    <item>
       <title>Cinola 0.3.12</title>
       <pubDate>Sun, 06 Dec 2026 23:52:46 +0100</pubDate>
       <sparkle:version>75</sparkle:version>
