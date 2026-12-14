@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.3.15</title>
+      <pubDate>Tue, 15 Dec 2026 00:10:15 +0100</pubDate>
+      <sparkle:version>85</sparkle:version>
+      <sparkle:shortVersionString>0.3.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Pick where the sound goes right in the player: a button next to the volume lists every output your Mac has, each device on its own row. The choice applies to Cinola only, is remembered, and switches live without losing the buffer. Seeking on a slow server lands much sooner: the player no longer throws away a segment that is still downloading. Home shelves such as Up Next now open aligned at their leading edge.]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.3.15/Cinola-0.3.15.zip" type="application/octet-stream" sparkle:edSignature="cxSLRSW1faDJn2C8L09XtHtVrUC6iG26qUeidKW/vBD4yPylWNHq5jnbffkKD7Cyjvssa3SJMC1lw2LnhR5+Cg==" length="29418350"/>
+    </item>
+    <item>
       <title>Cinola 0.3.14</title>
       <pubDate>Mon, 07 Dec 2026 02:21:06 +0100</pubDate>
       <sparkle:version>81</sparkle:version>
