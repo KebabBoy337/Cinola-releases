@@ -6,6 +6,30 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.4.0</title>
+      <pubDate>Tue, 15 Dec 2026 02:38:23 +0100</pubDate>
+      <sparkle:version>87</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>Skip intros and credits everywhere</b>: when the server has no media segments, Cinola looks them up on TheIntroDB and IntroDB.</li>
+<li><b>Ambient Mode</b>: a soft glow from the picture fills the space around the video.</li>
+<li><b>Custom skip intervals</b> for the back and forward buttons and arrow keys.</li>
+<li><b>Picture in Picture</b> now shows subtitles and has skip controls.</li>
+<li><b>Styled ASS/SSA subtitles</b>: fonts from the file and the MKV, colours, outlines, positioning, moves, fades, rotation, clips and karaoke. Can be turned off in Settings → Subtitles.</li>
+<li><b>AI upscaling</b> for video below HD can be switched on and off right in the player, with a live status of what it is doing.</li>
+<li><b>Dolby Vision</b>: play the HDR10 base layer instead when a profile 5/8 title looks wrong.</li>
+<li><b>AirPlay and Google Cast</b>: send a title to an Apple TV, a Chromecast or a Google TV; the player window becomes its remote.</li>
+<li><b>Bulk marking</b>: mark a whole season or series watched, select several titles, or Select All.</li>
+<li><b>Remove from Continue Watching</b> and hide titles from Up Next.</li>
+<li><b>Collections</b>: browse them, create your own and add or remove titles.</li>
+<li><b>Customize Home</b>: reorder and hide shelves, pin collections, libraries and genres.</li>
+<li><b>Open any video file in Cinola</b> from Finder, by drag and drop or with ⌘O; subtitles next to the file are picked up.</li>
+<li>Fixed: subtitles you turned off were still burned in when the server transcoded.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.4.0/Cinola-0.4.0.zip" type="application/octet-stream" sparkle:edSignature="5Yj5aoaK0ynM33Zj8VqBFzQpMFKIGZEOOxyEbcOtGqqdDT6x1g9obmoghgmvkyCUmUiwJ7BeF8rOIc3b3aXfDQ==" length="30013694"/>
+    </item>
+    <item>
       <title>Cinola 0.3.15</title>
       <pubDate>Tue, 15 Dec 2026 00:10:15 +0100</pubDate>
       <sparkle:version>85</sparkle:version>
