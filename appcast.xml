@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.5.1</title>
+      <pubDate>Tue, 15 Dec 2026 12:49:48 +0100</pubDate>
+      <sparkle:version>92</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>This Mac library.</b> Your movie and TV folders (on this Mac, an external drive, iCloud Drive or Google Drive) become a full library next to your Jellyfin servers: posters, backdrops, descriptions, cast and episode names from TMDB, Continue Watching, Up Next, Watchlist and the widget. Switch to it from the account menu (“This Mac”).</li><li>Cinola only reads file names and sizes while it looks, so files in iCloud or Google Drive aren't downloaded until you play them. NFO files and poster/fanart images next to your videos are used first.</li><li><b>Fix Match:</b> pick the right movie or show when a title is recognized wrong; titles Cinola couldn't recognize wait on a “Not Recognized” shelf on Home. You can also fix an episode's number. Nothing is ever written into your folders.</li><li>Watch progress for This Mac stays on this Mac. Settings → Library lists your folders and lets you set each one to Movies, TV Shows or Automatic.</li><li>This product uses the TMDB API but is not endorsed or certified by TMDB.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.5.1/Cinola-0.5.1.zip" type="application/octet-stream" sparkle:edSignature="xBjjjuOq9go/diMtITIowTB1EP0q2AuqYvQoXCqayLyfdfmWY6uEZA0NeTjSaWLflV25vrvSUF9f3sHnoK0rBg==" length="31035070"/>
+    </item>
+    <item>
       <title>Cinola 0.5.0</title>
       <pubDate>Tue, 15 Dec 2026 05:51:30 +0100</pubDate>
       <sparkle:version>90</sparkle:version>
