@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.5.0</title>
+      <pubDate>Tue, 15 Dec 2026 05:51:30 +0100</pubDate>
+      <sparkle:version>90</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Cinola isn't just for Jellyfin any more. The new welcome screen lets you start from a folder on your Mac, an external drive or network share, iCloud Drive, Google Drive (through Google Drive for desktop) or a Jellyfin server. Plex support is coming soon.</li><li>Folders in the sidebar: add one with Add Folder… (⇧⌘O) or drop a folder on the window, then browse its videos and subfolders and pick up where you left off.</li><li>Cinola works without a Jellyfin account: with only folders, the server sections stay out of the way.</li><li>Add Source… in the account menu connects another server or cloud.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.5.0/Cinola-0.5.0.zip" type="application/octet-stream" sparkle:edSignature="L/KIZd2Gig//LvqXWNFCQkHHOXms9uLtUQ9pmwd6nopO7ls0QuAW+fhcfmv6pdDQlGPudvdsLojJGHfMmq0sCA==" length="30203350"/>
+    </item>
+    <item>
       <title>Cinola 0.4.0</title>
       <pubDate>Tue, 15 Dec 2026 02:38:23 +0100</pubDate>
       <sparkle:version>87</sparkle:version>
