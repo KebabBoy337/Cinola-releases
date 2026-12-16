@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.5.3</title>
+      <pubDate>Wed, 16 Dec 2026 06:07:15 +0100</pubDate>
+      <sparkle:version>96</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Play in Quality</b> moved into the ⋯ menu on movie and series pages (on a series page it plays the episode the Play button would).</li><li><b>Ambient Mode</b> is now off by default; turn it on right in the player's Video tab.</li><li>Bigger icons in the round buttons on details pages.</li><li>“Go to Series” no longer shows on that series’ own page.</li><li>Fixed: Home rows could stay shifted after hiding and showing the sidebar.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.5.3/Cinola-0.5.3.zip" type="application/octet-stream" sparkle:edSignature="CbZO78c5RLXdFYujzs5pQMy3RZGCJAjuQnTabQwbLHu+KiK614Pk2ya/7XkCnhj2EtdwejCC9N991ZXc5g01AA==" length="40693788"/>
+    </item>
+    <item>
       <title>Cinola 0.5.2</title>
       <pubDate>Wed, 16 Dec 2026 05:26:24 +0100</pubDate>
       <sparkle:version>94</sparkle:version>
