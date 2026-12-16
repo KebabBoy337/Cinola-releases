@@ -5,7 +5,7 @@ this repository only holds the update feed (`appcast.xml`) and the release archi
 
 ## Install (first time)
 
-Requires a Mac with Apple Silicon and macOS 27.
+Requires a Mac with Apple Silicon and macOS 26 Tahoe or later.
 
 1. Download the latest `Cinola-x.y.z.zip` from [Releases](../../releases) and unzip it.
 2. Move `Cinola.app` to Applications.

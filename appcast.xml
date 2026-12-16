@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.5.2</title>
+      <pubDate>Wed, 16 Dec 2026 05:26:24 +0100</pubDate>
+      <sparkle:version>94</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Plex.</b> Sign in with your Plex account (in the browser, no addresses to type) and watch your Plex libraries next to Jellyfin and This Mac. Progress goes back to your Plex server. Watch Together, downloads and casting stay Jellyfin-only for now.</li><li><b>Play in another quality.</b> Pick Original or a lower bitrate for one play from the Play button, a card's menu, or the player's new Playback tab, on Jellyfin and Plex. In Watch Together the group pauses for a moment while the stream restarts, then plays on together.</li><li><b>Search</b> now finds collections and people.</li><li><b>Simpler player controls.</b> One Output button for the sound device, AirPlay and Google Cast. Speed and the sleep timer moved to the new Playback tab; a running timer shows on the bar. The next-episode button appears only when there is a next episode.</li><li><b>Find Subtitles</b> for server titles, through your Jellyfin server's subtitle plugins.</li><li>Timeline previews while scrubbing, even when the server has no trickplay images.</li><li>Optional crash reports (Settings → General → Privacy).</li><li>New app icon.</li><li>Fixed: audio or subtitle tracks picked on a details page could be off by one when the server had subtitle files next to the video.</li><li>Cinola now runs on macOS 26 Tahoe.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.5.2/Cinola-0.5.2.zip" type="application/octet-stream" sparkle:edSignature="4yM6AehLhhFqPhsZivZGAFFtgd/PPqoktUSsAb3zFhssKVy/q8H95APEqHwBMSWEIze4hpabHKeZeBUOGYaJBA==" length="40680699"/>
+    </item>
+    <item>
       <title>Cinola 0.5.1</title>
       <pubDate>Tue, 15 Dec 2026 12:49:48 +0100</pubDate>
       <sparkle:version>92</sparkle:version>
