@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.5.4</title>
+      <pubDate>Wed, 16 Dec 2026 07:07:32 +0100</pubDate>
+      <sparkle:version>98</sparkle:version>
+      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Episodes in the player.</b> A new Episodes button shows the series as a strip of stills, season by season, with the episode playing in the middle. Click one to play it.</li><li><b>Output next to the volume.</b> One button for the sound device, AirPlay and Google Cast. It shows the device Cinola plays to, and the list explains when AirPlay or Cast can't take the current video.</li><li><b>AirPlay with AI Upscaling.</b> For SD and 720p video the upscaler kept AirPlay away; the AirPlay row now turns it off for that video with one click.</li><li>The next-episode button moved next to the skip buttons.</li><li>Fixed: a 4:3 or square video opened a window taller than the screen.</li><li>Fixed: episode pictures in the Up Next card didn't load.</li><li>Google Cast is offered only for Jellyfin titles.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.5.4/Cinola-0.5.4.zip" type="application/octet-stream" sparkle:edSignature="Uoi1nHzLTjEJX0Cah6XArGaw7X8UnW+43HQM+IbwPsCB/HjS26UfoOFdNqW9qMXUw7e1XclaZLQaQciyb8DSCQ==" length="40859600"/>
+    </item>
+    <item>
       <title>Cinola 0.5.3</title>
       <pubDate>Wed, 16 Dec 2026 06:07:15 +0100</pubDate>
       <sparkle:version>96</sparkle:version>
