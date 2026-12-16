@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.5.5</title>
+      <pubDate>Wed, 16 Dec 2026 07:15:48 +0100</pubDate>
+      <sparkle:version>100</sparkle:version>
+      <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Timeline previews no longer show an empty box where the video isn't buffered yet: the bubble shows just the time, and a frame grows in when there is one.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.5.5/Cinola-0.5.5.zip" type="application/octet-stream" sparkle:edSignature="BOgWQ8GOlPCt9UW+En1zGfesi3Vq/WkWkJK83AGoJ5YMKLPldxh84GgnmMKnZViCnzTJ7nEIqHTeA1n7YpCtBw==" length="40865019"/>
+    </item>
+    <item>
       <title>Cinola 0.5.4</title>
       <pubDate>Wed, 16 Dec 2026 07:07:32 +0100</pubDate>
       <sparkle:version>98</sparkle:version>
