@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.5.8</title>
+      <pubDate>Sun, 27 Dec 2026 00:04:29 +0100</pubDate>
+      <sparkle:version>107</sparkle:version>
+      <sparkle:shortVersionString>0.5.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Watch Together no longer stutters every couple of seconds on AirPods: keeping in sync changed the playback speed over and over, and each change stopped the picture for a moment. Cinola now measures what a speed change costs, corrects rarely and gently, and stops when it doesn't help.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.5.8/Cinola-0.5.8.zip" type="application/octet-stream" sparkle:edSignature="mazva8kKuhJgidevqyHXICVyPW0BhECkgmc/j1oCenYcBh+/f707paeFO+G55A7yaYCPUPa83gAbVu2UfFUPAg==" length="41811027"/>
+    </item>
+    <item>
       <title>Cinola 0.5.7</title>
       <pubDate>Thu, 17 Dec 2026 04:20:28 +0100</pubDate>
       <sparkle:version>105</sparkle:version>
