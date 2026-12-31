@@ -6,6 +6,15 @@
     <description>Cinola updates</description>
     <language>en</language>
     <item>
+      <title>Cinola 0.5.9</title>
+      <pubDate>Thu, 31 Dec 2026 01:09:11 +0100</pubDate>
+      <sparkle:version>109</sparkle:version>
+      <sparkle:shortVersionString>0.5.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Watch Together: a new group now opens the video paused, so it no longer runs ahead while you wait for friends. When everyone's here, anyone presses Play and it starts for the whole group. The next episodes still start by themselves.</li></ul>]]></description>
+      <enclosure url="https://github.com/KebabBoy337/Cinola-releases/releases/download/v0.5.9/Cinola-0.5.9.zip" type="application/octet-stream" sparkle:edSignature="+RZ/iCGHjl/VZgzOU7/NScQm26rhcY7oBY8HyqMbHx53NDDUQgH0aKF4rqtMROW4JmR4xRR6YkqEWG6r5h5KAA==" length="41810705"/>
+    </item>
+    <item>
       <title>Cinola 0.5.8</title>
       <pubDate>Sun, 27 Dec 2026 00:04:29 +0100</pubDate>
       <sparkle:version>107</sparkle:version>
